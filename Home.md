@@ -7,3 +7,5 @@ This repo was created:
 * To show pull requests
 * To show issues
 * To show wiki's
+
+[How to Contribute](https://github.com/victor-cslee/single-repo-example/wiki/How-to-Contribute)
